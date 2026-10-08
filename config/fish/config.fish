@@ -28,7 +28,6 @@ alias gc="git commit"
 alias dps="docker ps"
 alias dcu="docker compose up -d"
 alias dcd="docker compose down"
-alias docker="lazydocker"
 
 # Hyprland
 alias hypedit="nano ~/.config/hypr/hyprland.lua"
