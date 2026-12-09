@@ -33,7 +33,7 @@ hl.workspace_rule({ workspace = "7", monitor = screen })
 local terminal    = "kitty"
 local fileManager = "nemo"
 local menu = "rofi -show drun -theme ~/.config/rofi/config.rasi"
-local browser = "librewolf"
+local browser = "thorium-browser-avx2"
 local code = "code"
 local discord = "flatpak run com.discordapp.Discord"
 local ai = "claude-desktop"
